@@ -1,5 +1,5 @@
 import nodemailer from 'nodemailer';
-import type { Transporter } from 'nodemailer';
+import type { Transporter, TransportConfig } from 'nodemailer';
 import { BRAND } from '@fluxure/shared';
 import { SMTP_PORT, SMTP_FROM, FRONTEND_URL, isSmtpInsecure } from '../config.js';
 import { createLogger } from '../logger.js';
@@ -81,7 +81,7 @@ function getTransporter(): Transporter {
     insecure: isSmtpInsecure(),
   });
 
-  transporter = nodemailer.createTransport(opts as nodemailer.TransportOptions);
+  transporter = nodemailer.createTransport(opts as TransportConfig);
 
   return transporter;
 }

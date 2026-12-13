@@ -11,6 +11,7 @@
 import dotenv from 'dotenv';
 import { resolve } from 'path';
 import nodemailer from 'nodemailer';
+import type { TransportConfig } from 'nodemailer';
 
 // Load .env from monorepo root
 dotenv.config({ path: resolve(import.meta.dirname, '../../../.env') });
@@ -44,7 +45,7 @@ if (user && pass) {
   opts.auth = { user, pass };
 }
 
-const transporter = nodemailer.createTransport(opts as nodemailer.TransportOptions);
+const transporter = nodemailer.createTransport(opts as TransportConfig);
 
 try {
   console.log('Verifying connection...');
