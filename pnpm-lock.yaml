@@ -134,8 +134,8 @@ importers:
         specifier: ^4.3.1
         version: 4.3.1(express-rate-limit@8.7.6(express@5.3.0))
       stripe:
-        specifier: ^20.4.1
-        version: 20.4.1(@types/node@25.6.2)
+        specifier: ^23.3.0
+        version: 23.3.0(@types/node@25.6.2)
       ws:
         specifier: ^8.23.2
         version: 8.23.2
@@ -3785,11 +3785,11 @@ packages:
     resolution: {integrity: sha512-1tB5mhVo7U+ETBKNf92xT4hrQa3pm0MZ0PQvuDnWgAAGHDsfp4lPSpiS6psrSiet87wyGPh9ft6wmhOMQ0hDiw==}
     engines: {node: '>=14.16'}
 
-  stripe@20.4.1:
-    resolution: {integrity: sha512-axCguHItc8Sxt0HC6aSkdVRPffjYPV7EQqZRb2GkIa8FzWDycE7nHJM19C6xAIynH1Qp1/BHiopSi96jGBxT0w==}
-    engines: {node: '>=16'}
+  stripe@23.3.0:
+    resolution: {integrity: sha512-bRi5Ow6G0/d+S+lOhlLnpMUqg5j0ZmW/64/GO+Y37VuJghaRctpF0ypnUcC9WKlFczzyFOgZImZsEfR6PPXG6w==}
+    engines: {node: '>=20'}
     peerDependencies:
-      '@types/node': '>=16'
+      '@types/node': '>=20'
     peerDependenciesMeta:
       '@types/node':
         optional: true
@@ -7349,7 +7349,7 @@ snapshots:
 
   strip-json-comments@5.0.3: {}
 
-  stripe@20.4.1(@types/node@25.6.2):
+  stripe@23.3.0(@types/node@25.6.2):
     optionalDependencies:
       '@types/node': 25.6.2
 
